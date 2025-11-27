@@ -1,0 +1,8 @@
+# Core dependencies
+selenium==4.24.0
+webdriver-manager==4.0.2
+
+# Optional helpers
+python-dotenv>=1.0.0
+
+# Logging and utilities (standard library mostly covers these)
